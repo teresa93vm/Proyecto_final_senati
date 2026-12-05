@@ -1,0 +1,26 @@
+{
+  "Logistic Regression": {
+    "accuracy": 0.6363636363636364,
+    "f1_macro": 0.6001304941371535,
+    "cv_accuracy_media": 0.6080582424012942,
+    "cv_accuracy_std": 0.013008127451062713
+  },
+  "Decision Tree Classifier": {
+    "accuracy": 0.7009569377990431,
+    "f1_macro": 0.6915425067988846,
+    "cv_accuracy_media": 0.7053124964143518,
+    "cv_accuracy_std": 0.009644069981718838
+  },
+  "Random Forest Classifier": {
+    "accuracy": 0.8755980861244019,
+    "f1_macro": 0.8725020630467745,
+    "cv_accuracy_media": 0.8811641595814258,
+    "cv_accuracy_std": 0.012942195554436747
+  },
+  "SVC": {
+    "accuracy": 0.7966507177033493,
+    "f1_macro": 0.7872928737990711,
+    "cv_accuracy_media": 0.7963696028822874,
+    "cv_accuracy_std": 0.012757724446481091
+  }
+}
